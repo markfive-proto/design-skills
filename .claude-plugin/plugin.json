@@ -1,0 +1,6 @@
+{
+  "name": "design-skills",
+  "version": "0.1.0",
+  "description": "UI/UX design review pipeline for auditing and elevating vibe-coded projects to production quality. Covers consistency, hierarchy, layout, typography, component states, and market-specific optimization.",
+  "skills": "auto"
+}
